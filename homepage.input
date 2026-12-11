@@ -326,7 +326,7 @@ hr { height: 0.3pt; }
 </body>
 
 </html>
-§publications_kohl.html§10-Dec-2026§
+§publications_kohl.html§11-Dec-2026§
 {DTD}
 <html>
 
@@ -430,7 +430,8 @@ hr { height: 0.3pt; }
     <a href = "https://arxiv.org/abs/2610.01793" target = "_blank">[Iskra 2026a]</a>,
     <a href = "https://arxiv.org/abs/2610.04274" target = "_blank">[Iskra 2026b]</a>,
     <a href = "https://doi.org/10.13140/RG.2.2.25764.72328" target = "_blank">[Xue, Yang, Yao 2026]</a>,
-    <a href = "https://www.researchgate.net/publication/418918341_An_undecidable_conjugacy_class_in_the_group_of_class_transpositions" target = "_blank">[Yang, Yang, Zhang 2026]</a>.
+    <a href = "https://www.researchgate.net/publication/418918341_An_undecidable_conjugacy_class_in_the_group_of_class_transpositions" target = "_blank">[Yang, Yang, Zhang 2026]</a>,
+    <a href = "https://doi.org/10.5281/zenodo.24915834" target = "_blank">[Aronov 2026a]</a>.
     <br /> <br />
   </li>
   <li>
@@ -547,8 +548,9 @@ hr { height: 0.3pt; }
     <a href = "https://arxiv.org/abs/2203.00912" target = "_blank">[Bond 2022]</a>,
     <a href = "http://dx.doi.org/10.1134/S2070046624020055" target = "_blank">[Siegel 2024]</a>,
     <a href = "http://dx.doi.org/10.48550/arXiv.2506.19115" target = "_blank">[Angermund 2025]</a>,
-    <a href = "https://arxiv.org/abs/2610.01793" target = "_blank">[Iskra 2026]</a>,
-    <a href = "https://www.researchgate.net/publication/418918341_An_undecidable_conjugacy_class_in_the_group_of_class_transpositions" target = "_blank">[Yang, Yang, Zhang 2026]</a>.
+    <a href = "https://arxiv.org/abs/2610.01793" target = "_blank">[Iskra 2026a]</a>,
+    <a href = "https://www.researchgate.net/publication/418918341_An_undecidable_conjugacy_class_in_the_group_of_class_transpositions" target = "_blank">[Yang, Yang, Zhang 2026]</a>,
+    <a href = "https://doi.org/10.5281/zenodo.25060117" target = "_blank">[Aronov 2026b]</a>.
     <br /> <br />
   </li>
   <li>
@@ -584,7 +586,7 @@ hr { height: 0.3pt; }
     Download:&nbsp;<a href = "preprints/cycles.pdf">PDF</a>. <br />
     Cited by <a href = "https://arxiv.org/abs/2409.13341" target = "_blank">[Bardakov, Iskra 2024]</a>,
     <a href = "https://arxiv.org/abs/2504.08595" target = "_blank">[Bardakov, Iskra 2025]</a>,
-    <a href = "https://kourovkanotebookorg.wordpress.com/wp-content/uploads/2026/09/18.48_en_final-1.pdf" target = "_blank">[Iskra 2026]</a>.
+    <a href = "https://arxiv.org/abs/2610.01793" target = "_blank">[Iskra 2026a]</a>.
   </li>
 </ul>
 
