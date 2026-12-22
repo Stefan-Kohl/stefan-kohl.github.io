@@ -326,7 +326,7 @@ hr { height: 0.3pt; }
 </body>
 
 </html>
-§publications_kohl.html§16-Dec-2026§
+§publications_kohl.html§22-Dec-2026§
 {DTD}
 <html>
 
@@ -543,7 +543,7 @@ hr { height: 0.3pt; }
   <li>
     <a href = "https://gap-packages.github.io/rcwa/" target = "_blank">RCWA</a>.
     Residue-class-wise affine groups. {GAP}&nbsp;package. 2005. <br />
-    Current version: 4.10.2 (released 12/10/2026). <br />
+    Current version: 4.11.0 (released 22/12/2026). <br />
     For a longer description, see <a href = "rcwa.html">here</a>. <br />
     Cited by <a href = "https://arxiv.org/abs/1909.09733" target = "_blank">[Siegel 2019]</a>,
     <a href = "https://arxiv.org/abs/2203.00912" target = "_blank">[Bond 2022]</a>,
@@ -568,7 +568,7 @@ hr { height: 0.3pt; }
   <li>
     <a href = "https://gap-packages.github.io/resclasses/" target = "_blank">ResClasses</a>.
     Set-theoretic computations with residue classes. {GAP}&nbsp;package. 2004. <br />
-    Current version: 4.8.0 (released 12/10/2026). <br />
+    Current version: 4.8.1 (released 22/12/2026). <br />
     For a longer description, see <a href = "resclasses.html">here</a>.
     <br /> <br />
   </li>
